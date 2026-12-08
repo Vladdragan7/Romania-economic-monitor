@@ -1,8 +1,8 @@
 {
-  "last_successful_refresh_utc": "2026-12-08T00:54:36Z",
+  "last_successful_refresh_utc": "2026-12-08T22:42:54Z",
   "series": {
     "gdp": {
-      "retrieved_at_utc": "2026-12-08T00:54:25Z",
+      "retrieved_at_utc": "2026-12-08T22:42:45Z",
       "source_last_updated": "2026-12-07T23:00:00+0100",
       "request_urls": [
         "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&lang=en&geo=RO&na_item=B1GQ&unit=CLV_PCH_SM&s_adj=SCA&sinceTimePeriod=2019-Q1"
@@ -13,7 +13,7 @@
       "latest_observation": "2026-07-01"
     },
     "hicp": {
-      "retrieved_at_utc": "2026-12-08T00:54:25Z",
+      "retrieved_at_utc": "2026-12-08T22:42:45Z",
       "source_last_updated": "2026-12-01T11:00:00+0100",
       "request_urls": [
         "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&lang=en&geo=RO&coicop18=TOTAL&unit=RCH_A&sinceTimePeriod=2019-01"
@@ -24,7 +24,7 @@
       "latest_observation": "2026-10-01"
     },
     "unemployment": {
-      "retrieved_at_utc": "2026-12-08T00:54:25Z",
+      "retrieved_at_utc": "2026-12-08T22:42:45Z",
       "source_last_updated": "2026-12-02T11:00:00+0100",
       "request_urls": [
         "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=en&geo=RO&s_adj=SA&age=TOTAL&sex=T&unit=PC_ACT&sinceTimePeriod=2019-01"
@@ -35,8 +35,8 @@
       "latest_observation": "2026-10-01"
     },
     "industrial_production": {
-      "retrieved_at_utc": "2026-12-08T00:54:26Z",
-      "source_last_updated": "2026-12-05T11:00:00+0100",
+      "retrieved_at_utc": "2026-12-08T22:42:46Z",
+      "source_last_updated": "2026-12-08T11:00:00+0100",
       "request_urls": [
         "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?format=JSON&lang=en&geo=RO&indic_bt=PRD&nace_r2=B-D&s_adj=SCA&unit=I21&sinceTimePeriod=2018-01"
       ],
@@ -46,7 +46,7 @@
       "latest_observation": "2026-09-01"
     },
     "earnings": {
-      "retrieved_at_utc": "2026-12-08T00:54:26Z",
+      "retrieved_at_utc": "2026-12-08T22:42:46Z",
       "source_last_updated": "2026-11-19T11:00:00+0100",
       "request_urls": [
         "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_r2_q?format=JSON&lang=en&geo=RO&lcstruct=D11&nace_r2=B-S&unit=I20&s_adj=SCA&sinceTimePeriod=2018-Q1"
@@ -57,7 +57,7 @@
       "latest_observation": "2026-04-01"
     },
     "eurron": {
-      "retrieved_at_utc": "2026-12-08T00:54:26Z",
+      "retrieved_at_utc": "2026-12-08T22:42:46Z",
       "source_last_updated": null,
       "request_urls": [
         "https://curs.bnr.ro/files/xml/years/nbrfxrates2019.xml",
@@ -69,10 +69,10 @@
         "https://curs.bnr.ro/files/xml/years/nbrfxrates2025.xml",
         "https://curs.bnr.ro/files/xml/years/nbrfxrates2026.xml"
       ],
-      "observations": 1988,
+      "observations": 1989,
       "missing_values_dropped": 0,
       "first_observation": "2019-01-03",
-      "latest_observation": "2026-12-07"
+      "latest_observation": "2026-12-08"
     }
   }
 }
