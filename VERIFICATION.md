@@ -2,7 +2,7 @@
 
 _This file is generated automatically by `refresh_data.py` (run daily on weekdays by GitHub Actions). Do not edit by hand._
 
-**Verification run (UTC):** 2026-12-11T04:55:03Z  
+**Verification run (UTC):** 2026-12-12T04:40:31Z  
 **Checks passed:** 10 of 10  
 **Indicators fully verified:** 6 of 6
 
@@ -30,7 +30,7 @@ Tolerances: directly reported values - half a unit of the next decimal place (0.
 | Industrial production | transformed (YoY % calculated by dashboard) | `sts_inpr_m | M.PRD.B-D.SCA.I21.RO` | 2026-09 | -6.2048 | -6.2048 | +0.000000 | 0.001 | **PASS** |
 | Wages and salaries (labour cost index) | direct | `lc_lci_r2_q | Q.SCA.I20.B-S.D11.RO` | 2026-Q2 | 173.6 | 173.6 | +0.000000 | 0.005 | **PASS** |
 | Wages and salaries (labour cost index) | transformed (YoY % calculated by dashboard) | `lc_lci_r2_q | Q.SCA.I20.B-S.D11.RO` | 2026-Q2 | 1.7585 | 1.7585 | +0.000000 | 0.001 | **PASS** |
-| EUR/RON exchange rate | direct | `BNR nbrfxrates{YYYY}.xml | Rate currency="EUR"` | 2026-12-10 | 5.3497 | 5.3497 | +0.000000 | 5e-06 | **PASS** |
+| EUR/RON exchange rate | direct | `BNR nbrfxrates{YYYY}.xml | Rate currency="EUR"` | 2026-12-11 | 5.3496 | 5.3496 | +0.000000 | 5e-06 | **PASS** |
 
 ## How each observation was checked
 
@@ -42,12 +42,12 @@ Tolerances: directly reported values - half a unit of the next decimal place (0.
   - Official value for 2026-Q3 retrieved with a separate single-period API request; dashboard value = latest observation of the series.
   - Official request: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&lang=en&geo=RO&na_item=B1GQ&unit=CLV_PCH_SM&s_adj=SCA&time=2026-Q3`
   - Evidence: `data/evidence/gdp_direct_2026-Q3.json`
-  - Official = 0.4, dashboard = 0.4, difference = +0.000000, tolerance = 0.005, checked at 2026-12-11T04:55:00Z
+  - Official = 0.4, dashboard = 0.4, difference = +0.000000, tolerance = 0.005, checked at 2026-12-12T04:40:28Z
 - **cross-check (calculated from levels)** - observation 2026-Q3: **PASS**
   - ((GDP, chain-linked volumes (2020 prices, million RON) 2026-Q3 = 309077.4) / (GDP, chain-linked volumes (2020 prices, million RON) 2025-Q3 [t-4 quarters] = 307693.8) - 1) x 100 = 0.4497; compared with official rounded rate 0.4
   - Official request: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&lang=en&geo=RO&na_item=B1GQ&unit=CLV20_MNAC&s_adj=SCA&time=2025-Q3&time=2026-Q3`
   - Evidence: `data/evidence/gdp_crosscheck_2026-Q3.json`
-  - Official = 0.449668, dashboard = 0.4, difference = -0.049668, tolerance = 0.06, checked at 2026-12-11T04:55:00Z
+  - Official = 0.449668, dashboard = 0.4, difference = -0.049668, tolerance = 0.06, checked at 2026-12-12T04:40:28Z
 
 ### HICP inflation
 
@@ -57,12 +57,12 @@ Tolerances: directly reported values - half a unit of the next decimal place (0.
   - Official value for 2026-10 retrieved with a separate single-period API request; dashboard value = latest observation of the series.
   - Official request: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&lang=en&geo=RO&coicop18=TOTAL&unit=RCH_A&time=2026-10`
   - Evidence: `data/evidence/hicp_direct_2026-10.json`
-  - Official = 7, dashboard = 7, difference = +0.000000, tolerance = 0.005, checked at 2026-12-11T04:55:00Z
+  - Official = 7, dashboard = 7, difference = +0.000000, tolerance = 0.005, checked at 2026-12-12T04:40:28Z
 - **cross-check (calculated from levels)** - observation 2026-10: **PASS**
   - ((HICP index (2025=100) 2026-10 = 110.23) / (HICP index (2025=100) 2025-10 [t-12 months] = 103.04) - 1) x 100 = 6.9779; compared with official rounded rate 7
   - Official request: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&lang=en&geo=RO&coicop18=TOTAL&unit=I25&time=2025-10&time=2026-10`
   - Evidence: `data/evidence/hicp_crosscheck_2026-10.json`
-  - Official = 6.977873, dashboard = 7, difference = +0.022127, tolerance = 0.06, checked at 2026-12-11T04:55:00Z
+  - Official = 6.977873, dashboard = 7, difference = +0.022127, tolerance = 0.06, checked at 2026-12-12T04:40:28Z
 
 ### Unemployment rate
 
@@ -72,7 +72,7 @@ Tolerances: directly reported values - half a unit of the next decimal place (0.
   - Official value for 2026-10 retrieved with a separate single-period API request; dashboard value = latest observation of the series.
   - Official request: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=en&geo=RO&s_adj=SA&age=TOTAL&sex=T&unit=PC_ACT&time=2026-10`
   - Evidence: `data/evidence/unemployment_direct_2026-10.json`
-  - Official = 6.3, dashboard = 6.3, difference = +0.000000, tolerance = 0.005, checked at 2026-12-11T04:55:01Z
+  - Official = 6.3, dashboard = 6.3, difference = +0.000000, tolerance = 0.005, checked at 2026-12-12T04:40:28Z
 
 ### Industrial production
 
@@ -82,12 +82,12 @@ Tolerances: directly reported values - half a unit of the next decimal place (0.
   - Official value for 2026-09 retrieved with a separate single-period API request; dashboard value = latest observation of the series.
   - Official request: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?format=JSON&lang=en&geo=RO&indic_bt=PRD&nace_r2=B-D&s_adj=SCA&unit=I21&time=2026-09`
   - Evidence: `data/evidence/industrial_production_direct_2026-09.json`
-  - Official = 90.7, dashboard = 90.7, difference = +0.000000, tolerance = 0.005, checked at 2026-12-11T04:55:01Z
+  - Official = 90.7, dashboard = 90.7, difference = +0.000000, tolerance = 0.005, checked at 2026-12-12T04:40:29Z
 - **transformed (YoY % calculated by dashboard)** - observation 2026-09: **PASS**
   - ((Index 2026-09 = 90.7) / (Index 2025-09 [t-12] = 96.7) - 1) x 100 = -6.2048
   - Official request: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?format=JSON&lang=en&geo=RO&indic_bt=PRD&nace_r2=B-D&s_adj=SCA&unit=I21&time=2025-09&time=2026-09`
   - Evidence: `data/evidence/industrial_production_yoy_2026-09.json`
-  - Official = -6.204757, dashboard = -6.204757, difference = +0.000000, tolerance = 0.001, checked at 2026-12-11T04:55:02Z
+  - Official = -6.204757, dashboard = -6.204757, difference = +0.000000, tolerance = 0.001, checked at 2026-12-12T04:40:29Z
 
 ### Wages and salaries (labour cost index)
 
@@ -98,20 +98,20 @@ Tolerances: directly reported values - half a unit of the next decimal place (0.
   - Official value for 2026-Q2 retrieved with a separate single-period API request; dashboard value = latest observation of the series.
   - Official request: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_r2_q?format=JSON&lang=en&geo=RO&lcstruct=D11&nace_r2=B-S&unit=I20&s_adj=SCA&time=2026-Q2`
   - Evidence: `data/evidence/earnings_direct_2026-Q2.json`
-  - Official = 173.6, dashboard = 173.6, difference = +0.000000, tolerance = 0.005, checked at 2026-12-11T04:55:02Z
+  - Official = 173.6, dashboard = 173.6, difference = +0.000000, tolerance = 0.005, checked at 2026-12-12T04:40:30Z
 - **transformed (YoY % calculated by dashboard)** - observation 2026-Q2: **PASS**
   - ((Index 2026-Q2 = 173.6) / (Index 2025-Q2 [t-4] = 170.6) - 1) x 100 = 1.7585
   - Official request: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_r2_q?format=JSON&lang=en&geo=RO&lcstruct=D11&nace_r2=B-S&unit=I20&s_adj=SCA&time=2025-Q2&time=2026-Q2`
   - Evidence: `data/evidence/earnings_yoy_2026-Q2.json`
-  - Official = 1.758499, dashboard = 1.758499, difference = +0.000000, tolerance = 0.001, checked at 2026-12-11T04:55:02Z
+  - Official = 1.758499, dashboard = 1.758499, difference = +0.000000, tolerance = 0.001, checked at 2026-12-12T04:40:30Z
 
 ### EUR/RON exchange rate
 
 - Source: Banca Nationala a Romaniei - official daily reference rates (XML) - [https://curs.bnr.ro/](https://curs.bnr.ro/)
 - Series: `BNR nbrfxrates{YYYY}.xml | Rate currency="EUR"`
-- **direct** - observation 2026-12-10: **PASS**
-  - EUR rate for 2026-12-10 read from the official BNR file of the last ten fixings (separate from the yearly archive nbrfxrates2026.xml used for the chart).
+- **direct** - observation 2026-12-11: **PASS**
+  - EUR rate for 2026-12-11 read from the official BNR file of the last ten fixings (separate from the yearly archive nbrfxrates2026.xml used for the chart).
   - Official request: `https://curs.bnr.ro/nbrfxrates10days.xml`
   - Evidence: `data/evidence/eurron_nbrfxrates10days.xml`
-  - Official = 5.3497, dashboard = 5.3497, difference = +0.000000, tolerance = 5e-06, checked at 2026-12-11T04:55:03Z
+  - Official = 5.3496, dashboard = 5.3496, difference = +0.000000, tolerance = 5e-06, checked at 2026-12-12T04:40:31Z
 
