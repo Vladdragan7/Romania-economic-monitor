@@ -3,12 +3,13 @@
  "class": "dataset",
  "label": "Labour cost index by NACE Rev. 2 activity - nominal value, quarterly data",
  "source": "ESTAT",
- "updated": "2026-11-19T11:00:00+0100",
+ "updated": "2026-12-17T11:00:00+0100",
  "value": {
-  "0": 173.6
+  "0": 170.8,
+  "1": 178.7
  },
  "status": {
-  "0": "p"
+  "1": "p"
  },
  "id": [
   "freq",
@@ -26,7 +27,7 @@
   1,
   1,
   1,
-  1
+  2
  ],
  "dimension": {
   "freq": {
@@ -99,10 +100,12 @@
    "label": "Time",
    "category": {
     "index": {
-     "2026-Q2": 0
+     "2025-Q3": 0,
+     "2026-Q3": 1
     },
     "label": {
-     "2026-Q2": "2026-Q2"
+     "2025-Q3": "2025-Q3",
+     "2026-Q3": "2026-Q3"
     }
    }
   }
@@ -115,7 +118,7 @@
   "datastructure": {
    "id": "LC_LCI_R2_Q",
    "agencyId": "ESTAT",
-   "version": "77.0"
+   "version": "78.0"
   },
   "annotation": [
    {
@@ -132,15 +135,15 @@
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_DATA",
-    "date": "2026-11-19T11:00:00+0100"
+    "date": "2026-12-17T11:00:00+0100"
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_GLOBAL",
-    "date": "2026-11-19T11:00:00+0100"
+    "date": "2026-12-17T11:00:00+0100"
    },
    {
     "type": "DISSEMINATION_TIMESTAMP_PLANNED",
-    "date": "2026-11-19T11:00:00+0100"
+    "date": "2026-12-17T11:00:00+0100"
    },
    {
     "type": "ESMS_HTML",
@@ -154,7 +157,7 @@
    },
    {
     "type": "OBS_COUNT",
-    "title": "2879492"
+    "title": "2906540"
    },
    {
     "type": "OBS_PERIOD_OVERALL_LATEST",
@@ -170,7 +173,7 @@
    },
    {
     "type": "UPDATE_DATA",
-    "date": "2026-11-19T11:00:00+0100"
+    "date": "2026-12-17T11:00:00+0100"
    },
    {
     "type": "UPDATE_STRUCTURE",
