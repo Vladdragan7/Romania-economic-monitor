@@ -2,7 +2,7 @@
 
 _This file is generated automatically by `refresh_data.py` (run daily on weekdays by GitHub Actions). Do not edit by hand._
 
-**Verification run (UTC):** 2026-12-24T17:59:39Z  
+**Verification run (UTC):** 2026-12-25T18:00:05Z  
 **Checks passed:** 10 of 10  
 **Indicators fully verified:** 6 of 6
 
@@ -42,12 +42,12 @@ Tolerances: directly reported values - half a unit of the next decimal place (0.
   - Official value for 2026-Q3 retrieved with a separate single-period API request; dashboard value = latest observation of the series.
   - Official request: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&lang=en&geo=RO&na_item=B1GQ&unit=CLV_PCH_SM&s_adj=SCA&time=2026-Q3`
   - Evidence: `data/evidence/gdp_direct_2026-Q3.json`
-  - Official = 0.4, dashboard = 0.4, difference = +0.000000, tolerance = 0.005, checked at 2026-12-24T17:59:35Z
+  - Official = 0.4, dashboard = 0.4, difference = +0.000000, tolerance = 0.005, checked at 2026-12-25T18:00:00Z
 - **cross-check (calculated from levels)** - observation 2026-Q3: **PASS**
   - ((GDP, chain-linked volumes (2020 prices, million RON) 2026-Q3 = 309077.4) / (GDP, chain-linked volumes (2020 prices, million RON) 2025-Q3 [t-4 quarters] = 307693.8) - 1) x 100 = 0.4497; compared with official rounded rate 0.4
   - Official request: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&lang=en&geo=RO&na_item=B1GQ&unit=CLV20_MNAC&s_adj=SCA&time=2025-Q3&time=2026-Q3`
   - Evidence: `data/evidence/gdp_crosscheck_2026-Q3.json`
-  - Official = 0.449668, dashboard = 0.4, difference = -0.049668, tolerance = 0.06, checked at 2026-12-24T17:59:35Z
+  - Official = 0.449668, dashboard = 0.4, difference = -0.049668, tolerance = 0.06, checked at 2026-12-25T18:00:01Z
 
 ### HICP inflation
 
@@ -57,12 +57,12 @@ Tolerances: directly reported values - half a unit of the next decimal place (0.
   - Official value for 2026-11 retrieved with a separate single-period API request; dashboard value = latest observation of the series.
   - Official request: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&lang=en&geo=RO&coicop18=TOTAL&unit=RCH_A&time=2026-11`
   - Evidence: `data/evidence/hicp_direct_2026-11.json`
-  - Official = 6.7, dashboard = 6.7, difference = +0.000000, tolerance = 0.005, checked at 2026-12-24T17:59:35Z
+  - Official = 6.7, dashboard = 6.7, difference = +0.000000, tolerance = 0.005, checked at 2026-12-25T18:00:02Z
 - **cross-check (calculated from levels)** - observation 2026-11: **PASS**
   - ((HICP index (2025=100) 2026-11 = 110.48) / (HICP index (2025=100) 2025-11 [t-12 months] = 103.54) - 1) x 100 = 6.7027; compared with official rounded rate 6.7
   - Official request: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&lang=en&geo=RO&coicop18=TOTAL&unit=I25&time=2025-11&time=2026-11`
   - Evidence: `data/evidence/hicp_crosscheck_2026-11.json`
-  - Official = 6.702724, dashboard = 6.7, difference = -0.002724, tolerance = 0.06, checked at 2026-12-24T17:59:35Z
+  - Official = 6.702724, dashboard = 6.7, difference = -0.002724, tolerance = 0.06, checked at 2026-12-25T18:00:02Z
 
 ### Unemployment rate
 
@@ -72,7 +72,7 @@ Tolerances: directly reported values - half a unit of the next decimal place (0.
   - Official value for 2026-10 retrieved with a separate single-period API request; dashboard value = latest observation of the series.
   - Official request: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=en&geo=RO&s_adj=SA&age=TOTAL&sex=T&unit=PC_ACT&time=2026-10`
   - Evidence: `data/evidence/unemployment_direct_2026-10.json`
-  - Official = 6.3, dashboard = 6.3, difference = +0.000000, tolerance = 0.005, checked at 2026-12-24T17:59:36Z
+  - Official = 6.3, dashboard = 6.3, difference = +0.000000, tolerance = 0.005, checked at 2026-12-25T18:00:02Z
 
 ### Industrial production
 
@@ -82,12 +82,12 @@ Tolerances: directly reported values - half a unit of the next decimal place (0.
   - Official value for 2026-10 retrieved with a separate single-period API request; dashboard value = latest observation of the series.
   - Official request: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?format=JSON&lang=en&geo=RO&indic_bt=PRD&nace_r2=B-D&s_adj=SCA&unit=I21&time=2026-10`
   - Evidence: `data/evidence/industrial_production_direct_2026-10.json`
-  - Official = 90.8, dashboard = 90.8, difference = +0.000000, tolerance = 0.005, checked at 2026-12-24T17:59:36Z
+  - Official = 90.8, dashboard = 90.8, difference = +0.000000, tolerance = 0.005, checked at 2026-12-25T18:00:03Z
 - **transformed (YoY % calculated by dashboard)** - observation 2026-10: **PASS**
   - ((Index 2026-10 = 90.8) / (Index 2025-10 [t-12] = 97.2) - 1) x 100 = -6.5844
   - Official request: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?format=JSON&lang=en&geo=RO&indic_bt=PRD&nace_r2=B-D&s_adj=SCA&unit=I21&time=2025-10&time=2026-10`
   - Evidence: `data/evidence/industrial_production_yoy_2026-10.json`
-  - Official = -6.584362, dashboard = -6.584362, difference = +0.000000, tolerance = 0.001, checked at 2026-12-24T17:59:36Z
+  - Official = -6.584362, dashboard = -6.584362, difference = +0.000000, tolerance = 0.001, checked at 2026-12-25T18:00:03Z
 
 ### Wages and salaries (labour cost index)
 
@@ -98,12 +98,12 @@ Tolerances: directly reported values - half a unit of the next decimal place (0.
   - Official value for 2026-Q3 retrieved with a separate single-period API request; dashboard value = latest observation of the series.
   - Official request: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_r2_q?format=JSON&lang=en&geo=RO&lcstruct=D11&nace_r2=B-S&unit=I20&s_adj=SCA&time=2026-Q3`
   - Evidence: `data/evidence/earnings_direct_2026-Q3.json`
-  - Official = 178.7, dashboard = 178.7, difference = +0.000000, tolerance = 0.005, checked at 2026-12-24T17:59:38Z
+  - Official = 178.7, dashboard = 178.7, difference = +0.000000, tolerance = 0.005, checked at 2026-12-25T18:00:04Z
 - **transformed (YoY % calculated by dashboard)** - observation 2026-Q3: **PASS**
   - ((Index 2026-Q3 = 178.7) / (Index 2025-Q3 [t-4] = 170.8) - 1) x 100 = 4.6253
   - Official request: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_r2_q?format=JSON&lang=en&geo=RO&lcstruct=D11&nace_r2=B-S&unit=I20&s_adj=SCA&time=2025-Q3&time=2026-Q3`
   - Evidence: `data/evidence/earnings_yoy_2026-Q3.json`
-  - Official = 4.625293, dashboard = 4.625293, difference = +0.000000, tolerance = 0.001, checked at 2026-12-24T17:59:38Z
+  - Official = 4.625293, dashboard = 4.625293, difference = +0.000000, tolerance = 0.001, checked at 2026-12-25T18:00:04Z
 
 ### EUR/RON exchange rate
 
@@ -113,5 +113,5 @@ Tolerances: directly reported values - half a unit of the next decimal place (0.
   - EUR rate for 2026-12-24 read from the official BNR file of the last ten fixings (separate from the yearly archive nbrfxrates2026.xml used for the chart).
   - Official request: `https://curs.bnr.ro/nbrfxrates10days.xml`
   - Evidence: `data/evidence/eurron_nbrfxrates10days.xml`
-  - Official = 5.349, dashboard = 5.349, difference = +0.000000, tolerance = 5e-06, checked at 2026-12-24T17:59:39Z
+  - Official = 5.349, dashboard = 5.349, difference = +0.000000, tolerance = 5e-06, checked at 2026-12-25T18:00:05Z
 
