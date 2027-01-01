@@ -25,3 +25,4 @@ refresh_start_utc,refresh_end_utc,run_environment,status,series_requested,series
 2026-12-29T19:18:52Z,2026-12-29T19:18:58Z,github-actions,SUCCESS,6,6,6,2026-Q3,2026-11,2026-10,2026-10,2026-Q3,2026-12-29,
 2026-12-30T23:19:36Z,2026-12-30T23:19:42Z,github-actions,SUCCESS,6,6,6,2026-Q3,2026-11,2026-10,2026-10,2026-Q3,2026-12-30,
 2026-12-31T19:10:23Z,2026-12-31T19:10:29Z,github-actions,SUCCESS,6,6,6,2026-Q3,2026-11,2026-10,2026-10,2026-Q3,2026-12-31,
+2027-01-01T19:10:22Z,2027-01-01T19:10:32Z,github-actions,FAILED,6,5,0,2026-Q3,2026-11,2026-10,2026-10,2026-Q3,,eurron: DataSourceError: Request failed after 3 attempts (https://curs.bnr.ro/files/xml/years/nbrfxrates2027.xml): HTTP 502 from https://curs.bnr.ro/files/xml/years/nbrfxrates2027.xml
